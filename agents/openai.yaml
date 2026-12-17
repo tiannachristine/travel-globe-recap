@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel Globe Recap"
+  short_description: "Animate a flight log over a satellite globe"
+  default_prompt: "Use $travel-globe-recap to turn my flight screenshots into a vertical recap with flags and no dates."
